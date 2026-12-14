@@ -7,7 +7,6 @@ import env from "@/config/env";
 import { Toaster } from "react-hot-toast";
 import ProviderContext from "@/components/context/provider.context";
 import { GoogleAnalytics } from "@next/third-parties/google";
-import ChatWidget from "@/components/shared/ChatWidget";
 import { SITE_NAME, SITE_URL } from "@/lib/seo";
 
 const geistSans = Geist({
@@ -160,7 +159,6 @@ export default function RootLayout({
           <Header />
           <main id="main-content">{children}</main>
           <Footer />
-          <ChatWidget />
           <Toaster
             position="top-center"
             toastOptions={{
